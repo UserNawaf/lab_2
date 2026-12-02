@@ -42,8 +42,6 @@ public class Main {
     }
 
 
-
-
     public static void main(String[] args) {
 
 
@@ -70,7 +68,6 @@ public class Main {
         }
 
         System.out.println(result);
-
         // Q2 :
         int[] array_Q2 = {1, 1, 1, 3, 3, 5};
         int[] occurs = {3, 1, 9};
@@ -180,11 +177,11 @@ public class Main {
                 + checkUpperCaseLowerCase(password);
 
         if (totalScore >= 8)
-            System.out.println("Password is strong.");
+            System.out.println("Password is strong");
         else if (totalScore >= 5)
-            System.out.println("Password is moderately strong.");
+            System.out.println("Password is moderately strong");
         else
-            System.out.println("Password is weak.");
+            System.out.println("Password is weaks");
 
         sc.close();
 
