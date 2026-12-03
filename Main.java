@@ -80,9 +80,13 @@ public class Main {
             }
             System.out.println(occurs_new + " occurs " + count + "times");
         }
+// add sccaner 
 
+        // Q3 : sort
 
-        // Q3 :
+        //
+
+        // scanner 
 
 
         int[] array_q3 = {1, 4, 17, 7, 25, 3, 100};
@@ -116,7 +120,7 @@ public class Main {
             switch (choice) {
                 case 1:
                     System.out.println("Enter " + size + "elements:");
-                    for (int i = 0; i < size; i++) {
+                    for (int i = 0; i < size; i++) { // rename. 
                         array_q5[i] = sc.nextInt();
                     }
                     break;
@@ -141,6 +145,8 @@ public class Main {
                         System.out.println(key + " not found");
                     break;
 
+
+                    // sort 
                 case 4:
                     Arrays.sort(array_q5);
                     System.out.println("Sorted: " + Arrays.toString(array_q5));
